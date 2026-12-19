@@ -1,6 +1,6 @@
 ! ========================================================
-! ADGUARD DNS-ZULASSUNGSLISTE – KOMBINIERT, BEREINIGT & THEMATISCH
-! Erstellt am: 14 Dec 2026 22:49 UTC | Einträge in dieser Datei: 2122
+! AdGuard Home DNS-ZULASSUNGSLISTE – KOMBINIERT, BEREINIGT & THEMATISCH
+! Erstellt am: 17 Dec 2026 19:52 UTC | Einträge in dieser Datei: 2123
 ! Format: @@||domain^ (inkl. optionaler AdGuard-Modifier)
 ! Copyright: Stephan Leonhard
 ! ========================================================
@@ -49,7 +49,7 @@
 @@||x1.c.lencr.org^
 @@||x2.c.lencr.org^
 ! --------------------------------------------------------
-! Router, Netzwerk-Hardware & VPN (42)
+! Router, Netzwerk-Hardware & VPN (43)
 ! --------------------------------------------------------
 @@||ad.lifesight.io^
 @@||api-homecare-cloud.i.tplinknbu.com^
@@ -72,6 +72,7 @@
 @@||go.nordvpn.net^
 @@||goto.algolia.com^
 @@||ips1.unifi-ai.com^
+@@||links.iterable.com^
 @@||meraki.com^
 @@||meraki.net^
 @@||msirouter.login^
@@ -290,7 +291,7 @@
 @@||www.googleapis.com^
 @@||www3.l.google.com^
 ! --------------------------------------------------------
-! Streaming: Internationale Dienste & CDNs (104)
+! Streaming: Internationale Dienste & CDNs (103)
 ! --------------------------------------------------------
 @@||5d404.v.fwmrm.net^
 @@||aax-eu-zaz.amazon.com.tr^
@@ -319,7 +320,6 @@
 @@||cbsaavideo.com^
 @@||cbsi.com^
 @@||click.justwatch.com^
-@@||click.linksynergy.com^
 @@||cloudfront.net^
 @@||crunchyroll.com^
 @@||d1s5sc8803ie5f.cloudfront.net^
@@ -1050,7 +1050,7 @@
 @@||track.grove.co^
 @@||wbsapi.withings.net^
 ! --------------------------------------------------------
-! Paketverfolgung & Lieferdienste (61)
+! Paketverfolgung & Lieferdienste (60)
 ! --------------------------------------------------------
 @@||account.postnord.com^
 @@||alitems.co^
@@ -1080,7 +1080,6 @@
 @@||smart.link^
 @@||t.clickwise.net^
 @@||tapfiliate.com^
-@@||tm.simptrack.com^
 @@||track.aliexpress.com^
 @@||track.earlybird.se^
 @@||track.glovoapp.com^
@@ -1263,7 +1262,7 @@
 @@||you-porn.com^
 @@||youporndeutsch.biz^
 ! --------------------------------------------------------
-! Sonstige / Nicht zugeordnet (924)
+! Sonstige / Nicht zugeordnet (926)
 ! --------------------------------------------------------
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -1526,6 +1525,7 @@
 @@||click.icptrack.com^
 @@||click.klarna.de^
 @@||click.landsend.com^
+@@||click.linksynergy.com^
 @@||click.mail.macmillan.com^
 @@||click.mc.crimsontrace.com^
 @@||click.member.americanexpress.com^
@@ -1769,7 +1769,6 @@
 @@||linkmybrand.com^
 @@||links.e.theatlantic.com^
 @@||links.email.crunchbase.com^
-@@||links.iterable.com^
 @@||linksaffiliate.com^
 @@||linksmail.geosolinc.com^
 @@||linkspasson.com^
@@ -2058,6 +2057,7 @@
 @@||tlaol.com^
 @@||tlh.gedidigital.it^
 @@||tm.attrxs.de^
+@@||tm.simptrack.com^
 @@||tms.capitalone.com^
 @@||to.klatsa.nl^
 @@||tongji.cn^
@@ -2124,6 +2124,7 @@
 @@||tradetracker.com^
 @@||trck.easy-m.de^
 @@||trck.fttrck.net^
+@@||trck.linkster.co^
 @@||trk.affapp.io^
 @@||trk.affattr.com^
 @@||trk.bc.footlocker.com^
