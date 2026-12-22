@@ -1,6 +1,6 @@
 ! ========================================================
 ! AdGuard Home DNS-ZULASSUNGSLISTE – KOMBINIERT, BEREINIGT & THEMATISCH
-! Erstellt am: 17 Dec 2026 19:52 UTC | Einträge in dieser Datei: 2123
+! Erstellt am: 22 Dec 2026 22:13 UTC | Einträge in dieser Datei: 2147
 ! Format: @@||domain^ (inkl. optionaler AdGuard-Modifier)
 ! Copyright: Stephan Leonhard
 ! ========================================================
@@ -1050,7 +1050,7 @@
 @@||track.grove.co^
 @@||wbsapi.withings.net^
 ! --------------------------------------------------------
-! Paketverfolgung & Lieferdienste (60)
+! Paketverfolgung & Lieferdienste (61)
 ! --------------------------------------------------------
 @@||account.postnord.com^
 @@||alitems.co^
@@ -1080,6 +1080,7 @@
 @@||smart.link^
 @@||t.clickwise.net^
 @@||tapfiliate.com^
+@@||tm.simptrack.com^
 @@||track.aliexpress.com^
 @@||track.earlybird.se^
 @@||track.glovoapp.com^
@@ -1161,108 +1162,7 @@
 @@||sophosxl.net^
 @@||www.bankid.com^
 ! --------------------------------------------------------
-! Grauzone (98)
-! --------------------------------------------------------
-@@||a.jimdo.com^$important
-@@||a.magsrv.com^$client='W530'
-@@||ad.twinrdengine.com^$client='W530'
-@@||adc3.lol^$client='W530'
-@@||ads.mozilla.org^$client='W530'
-@@||analytics-xpress.jabra.com^$important
-@@||api.mixpanel.com^$client='W530'
-@@||api.phantom.avira-vpn.com^$important
-@@||backupstatic.twincdn.com^$client='W530'
-@@||bmedia-gcore.justservingfiles.net^$client='W530'
-@@||boerse.im^
-@@||browser-intake-datadoghq.com^$client='W530'
-@@||buzzer.xhamster.desi^$client='W530'
-@@||c.pki.goog^$important
-@@||cc-api-data.adobe.io^$client='W530'
-@@||cdn.modusygunaciro.com^$client='W530'
-@@||cdn23381261.ahacdn.me^$client='W530'
-@@||cdn52130432.ahacdn.me^$client='W530'
-@@||cdn69197141.ahacdn.me^$client='W530'
-@@||cdn70117085.ahacdn.me^$client='W530'
-@@||cdn82020935.ahacdn.me^$client='W530'
-@@||cdn83753766.ahacdn.me^$client='W530'
-@@||chtntor.com^$client='W530'
-@@||collector.xhamster.desi^$client='W530'
-@@||cws.conviva.com^$client='W530'
-@@||de.pornhub.org^
-@@||dns.google^$important
-@@||drivefrontend-pa.googleapis.com^$client='W530'
-@@||drivefrontend-pa.googleapis.com^$important
-@@||ep1.adtrafficquality.google^$client='W530'
-@@||feature-flagging.deepl.com^$important
-@@||firefox-portal-detection.com^$client='W530'
-@@||firefox-portal-detection.com^$important
-@@||fonts.jimstatic.com^$important
-@@||ge.xhamster.desi^$client='W530'
-@@||googleads.g.doubleclick.net^$important
-@@||ic-nss.flixcdn.com^$client='W530'
-@@||ic-ph-nss.xhcdn.com^$client='W530'
-@@||ic-tt-nss.xhcdn.com^$client='W530'
-@@||ic-ut-nss.xhcdn.com^$client='W530'
-@@||ic-vrm-nss.xhcdn.com^$client='W530'
-@@||ic-vt-nss.xhcdn.com^$client='W530'
-@@||imap.gmail.com^$important
-@@||img.doppiocdn.com^$client='W530'
-@@||incoming.telemetry.mozilla.org^$client='W530'
-@@||ip142234872.ahcdn.com^$client='W530'
-@@||ip142236442.ahcdn.com^$client='W530'
-@@||ip179686385.ahcdn.com^$client='W530'
-@@||ip225236225.ahcdn.com^$client='W530'
-@@||ip254336198.ahcdn.com^$client='W530'
-@@||jssdk.juneworewyjyna.com^$client='W530'
-@@||jssdk.modusygunaciro.com^$client='W530'
-@@||lens-pa.googleapis.com^$important
-@@||mygully.com^
-@@||oauth2.googleapis.com^$important
-@@||ovhv60.twincdn.com^$client='W530'
-@@||ovhv77.twincdn.com^$client='W530'
-@@||ovhv84.twincdn.com^$client='W530'
-@@||play-lh.googleusercontent.com^$important
-@@||pornohammer.com^
-@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^$client='W530'
-@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^$important
-@@||pushpad.xyz^$client='W530'
-@@||robinfrontend-pa.googleapis.com^$important
-@@||share.google^$important
-@@||signaler-pa.googleapis.com^$important
-@@||speechs3proto2-pa.googleapis.com^$important
-@@||static-ah.xhcdn.com^$client='W530'
-@@||static-nss.xhcdn.com^$client='W530'
-@@||static2.twincdn.com^$client='W530'
-@@||statsigapi.net^$important
-@@||thepornlist.net^
-@@||thumb-ah.flixcdn.com^$client='W530'
-@@||thumb-v-nss.xhcdn.com^$client='W530'
-@@||thumb-v-nss.xhpingcdn.com^$client='W530'
-@@||thumb-v4.xhcdn.com^$client='W530'
-@@||thumb-v8.xhcdn.com^$client='W530'
-@@||update.googleapis.com^$important
-@@||valentine.xhamster.desi^$client='W530'
-@@||video-a.xhcdn.com^$client='W530'
-@@||video-nss-a.xhcdn.com^$client='W530'
-@@||video-nss.xhcdn.com^$client='W530'
-@@||video3.xhcdn.com^$client='W530'
-@@||video5.xhcdn.com^$client='W530'
-@@||wp1045488.mail.server-he.de^$important
-@@||www.chtntor.com^$client='W530'
-@@||www.google-analytics.com^$client='W530'
-@@||www.googletagmanager.com^$client='W530'
-@@||www.googletagmanager.com^$important
-@@||www.ingenieur.de^$client='W530'
-@@||www.luxnote-hannover.de^$important
-@@||www.share.google^$important
-@@||www.xhamster.desi^$client='W530'
-@@||www.zdfheute.de^$important
-@@||xhamster.com^
-@@||xhamster.desi^$client='W530'
-@@||you-porn.com^
-@@||youporndeutsch.biz^
-! --------------------------------------------------------
-! Sonstige / Nicht zugeordnet (926)
+! DNS Whitelist – AdGuard Home Whitelist (Kompakt) (925)
 ! --------------------------------------------------------
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -2057,7 +1957,6 @@
 @@||tlaol.com^
 @@||tlh.gedidigital.it^
 @@||tm.attrxs.de^
-@@||tm.simptrack.com^
 @@||tms.capitalone.com^
 @@||to.klatsa.nl^
 @@||tongji.cn^
@@ -2190,3 +2089,131 @@
 @@||xprrtupdate.com^
 @@||yellowbook.com^
 @@||zyxel.box^
+! --------------------------------------------------------
+! Grauzone (121)
+! --------------------------------------------------------
+@@||a.jimdo.com^
+@@||a.jimdo.com^$important
+@@||a.magsrv.com^
+@@||ad.twinrdengine.com^
+@@||adc3.lol^
+@@||ads.mozilla.org^
+@@||analytics-xpress.jabra.com^
+@@||analytics-xpress.jabra.com^$important
+@@||api.mixpanel.com^
+@@||api.phantom.avira-vpn.com^
+@@||api.phantom.avira-vpn.com^$important
+@@||backupstatic.twincdn.com^
+@@||bmedia-gcore.justservingfiles.net^
+@@||boerse.im^
+@@||browser-intake-datadoghq.com^
+@@||buzzer.xhamster.desi^
+@@||c.pki.goog^
+@@||c.pki.goog^$important
+@@||cc-api-data.adobe.io^
+@@||cdn.modusygunaciro.com^
+@@||cdn23381261.ahacdn.me^
+@@||cdn52130432.ahacdn.me^
+@@||cdn69197141.ahacdn.me^
+@@||cdn70117085.ahacdn.me^
+@@||cdn82020935.ahacdn.me^
+@@||cdn83753766.ahacdn.me^
+@@||chtntor.com^
+@@||collector.xhamster.desi^
+@@||cws.conviva.com^
+@@||de.pornhub.org^
+@@||dns.google^
+@@||dns.google^$important
+@@||drivefrontend-pa.googleapis.com^
+@@||drivefrontend-pa.googleapis.com^$important
+@@||ep1.adtrafficquality.google^
+@@||feature-flagging.deepl.com^
+@@||feature-flagging.deepl.com^$important
+@@||firefox-portal-detection.com^
+@@||firefox-portal-detection.com^$important
+@@||fonts.jimstatic.com^
+@@||fonts.jimstatic.com^$important
+@@||ge.xhamster.desi^
+@@||googleads.g.doubleclick.net^
+@@||googleads.g.doubleclick.net^$important
+@@||ic-nss.flixcdn.com^
+@@||ic-ph-nss.xhcdn.com^
+@@||ic-tt-nss.xhcdn.com^
+@@||ic-ut-nss.xhcdn.com^
+@@||ic-vrm-nss.xhcdn.com^
+@@||ic-vt-nss.xhcdn.com^
+@@||imap.gmail.com^
+@@||imap.gmail.com^$important
+@@||img.doppiocdn.com^
+@@||incoming.telemetry.mozilla.org^
+@@||ip142234872.ahcdn.com^
+@@||ip142236442.ahcdn.com^
+@@||ip179686385.ahcdn.com^
+@@||ip225236225.ahcdn.com^
+@@||ip254336198.ahcdn.com^
+@@||jssdk.juneworewyjyna.com^
+@@||jssdk.modusygunaciro.com^
+@@||lens-pa.googleapis.com^
+@@||lens-pa.googleapis.com^$important
+@@||mygully.com^
+@@||oauth2.googleapis.com^
+@@||oauth2.googleapis.com^$important
+@@||ovhv60.twincdn.com^
+@@||ovhv77.twincdn.com^
+@@||ovhv84.twincdn.com^
+@@||play-lh.googleusercontent.com^
+@@||play-lh.googleusercontent.com^$important
+@@||pornohammer.com^
+@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^
+@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^$important
+@@||pushpad.xyz^
+@@||robinfrontend-pa.googleapis.com^
+@@||robinfrontend-pa.googleapis.com^$important
+@@||share.google^
+@@||share.google^$important
+@@||signaler-pa.googleapis.com^
+@@||signaler-pa.googleapis.com^$important
+@@||speechs3proto2-pa.googleapis.com^
+@@||speechs3proto2-pa.googleapis.com^$important
+@@||static-ah.xhcdn.com^
+@@||static-nss.xhcdn.com^
+@@||static2.twincdn.com^
+@@||statsigapi.net^
+@@||statsigapi.net^$important
+@@||thepornlist.net^
+@@||thumb-ah.flixcdn.com^
+@@||thumb-v-nss.xhcdn.com^
+@@||thumb-v-nss.xhpingcdn.com^
+@@||thumb-v4.xhcdn.com^
+@@||thumb-v8.xhcdn.com^
+@@||update.googleapis.com^
+@@||update.googleapis.com^$important
+@@||valentine.xhamster.desi^
+@@||video-a.xhcdn.com^
+@@||video-nss-a.xhcdn.com^
+@@||video-nss.xhcdn.com^
+@@||video3.xhcdn.com^
+@@||video5.xhcdn.com^
+@@||wp1045488.mail.server-he.de^
+@@||wp1045488.mail.server-he.de^$important
+@@||www.chtntor.com^
+@@||www.google-analytics.com^
+@@||www.googletagmanager.com^
+@@||www.googletagmanager.com^$important
+@@||www.ingenieur.de^
+@@||www.luxnote-hannover.de^
+@@||www.luxnote-hannover.de^$important
+@@||www.share.google^
+@@||www.share.google^$important
+@@||www.xhamster.desi^
+@@||www.zdfheute.de^
+@@||www.zdfheute.de^$important
+@@||xhamster.com^
+@@||xhamster.desi^
+@@||xhamster.desi^$client=W530|S26-Ultra-von-Stephan
+@@||you-porn.com^
+@@||youporndeutsch.biz^
+! --------------------------------------------------------
+! Sonstige / Nicht zugeordnet (1)
+! --------------------------------------------------------
+@@||l.ouest-france.fr^
