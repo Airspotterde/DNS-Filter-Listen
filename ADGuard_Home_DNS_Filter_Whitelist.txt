@@ -1,6 +1,6 @@
 ! ========================================================
 ! AdGuard Home DNS-ZULASSUNGSLISTE – KOMBINIERT, BEREINIGT & THEMATISCH
-! Erstellt am: 22 Dec 2026 22:13 UTC | Einträge in dieser Datei: 2147
+! Erstellt am: 30 Dec 2026 18:14 UTC | Einträge in dieser Datei: 2152
 ! Format: @@||domain^ (inkl. optionaler AdGuard-Modifier)
 ! Copyright: Stephan Leonhard
 ! ========================================================
@@ -291,7 +291,7 @@
 @@||www.googleapis.com^
 @@||www3.l.google.com^
 ! --------------------------------------------------------
-! Streaming: Internationale Dienste & CDNs (103)
+! Streaming: Internationale Dienste & CDNs (106)
 ! --------------------------------------------------------
 @@||5d404.v.fwmrm.net^
 @@||aax-eu-zaz.amazon.com.tr^
@@ -319,6 +319,7 @@
 @@||bamgrid.com^
 @@||cbsaavideo.com^
 @@||cbsi.com^
+@@||cl.rakuten-bank.co.jp^
 @@||click.justwatch.com^
 @@||cloudfront.net^
 @@||crunchyroll.com^
@@ -334,6 +335,7 @@
 @@||disneyplus.bn5x.net^
 @@||disneyplus.com^
 @@||dssott.com^
+@@||fes.rakuten-bank.co.jp^
 @@||fiona.amazon.com^
 @@||fireoscaptiveportal.com^
 @@||firetvcaptiveportal.com^
@@ -375,6 +377,7 @@
 @@||push.prod.netflix.com^
 @@||push.prod.netflix.net^
 @@||pv-cdn.net^
+@@||r.rakuten.co.jp^
 @@||rakuten.com^
 @@||rakuten.tv^
 @@||roku.com^
@@ -448,7 +451,7 @@
 @@||zdf.de^
 @@||zdfmediathek.de^
 ! --------------------------------------------------------
-! Sport-Streaming (19)
+! Sport-Streaming (20)
 ! --------------------------------------------------------
 @@||click.mailing.ticketmaster.com^
 @@||click.members.nra.org^
@@ -462,6 +465,7 @@
 @@||ia.hit.interia.pl^
 @@||indazn.com^
 @@||intersport.peerius.com^
+@@||link.mail.dazn.com^
 @@||obituaries.therecord.com^
 @@||oc.sparkasse.de^
 @@||passport.bobo.com^
@@ -470,7 +474,7 @@
 @@||sportdigital.tv^
 @@||sumo.cdn.tv2.no^
 ! --------------------------------------------------------
-! YouTube, Plex & Medienplattformen (63)
+! YouTube, Plex & Medienplattformen (64)
 ! --------------------------------------------------------
 @@||acoustid.plex.tv^
 @@||api.audnex.us^
@@ -511,6 +515,7 @@
 @@||plexamp.plex.tv^
 @@||proxy.plex.tv^
 @@||pubsub.plex.tv^
+@@||redirect.appmetrica.yandex.com^
 @@||redirector.googlevideo.com^
 @@||s.youtube.com^
 @@||s.ytimg.com^
@@ -536,7 +541,7 @@
 @@||yt3.ggpht.com^
 @@||ytimg.com^
 ! --------------------------------------------------------
-! Soziale Netzwerke & Messenger (144)
+! Soziale Netzwerke & Messenger (148)
 ! --------------------------------------------------------
 @@||2performant.com^
 @@||aapi.shouldianswer.net^
@@ -575,6 +580,7 @@
 @@||chat.signal.org^
 @@||click.channelsight.com^
 @@||click.discord.com^
+@@||click.grammarly.com^
 @@||click.instantink.hpsmart.com^
 @@||click.snapshat.com^
 @@||click.virt.exacttarget.com^
@@ -586,6 +592,7 @@
 @@||dl.discordapp.com^
 @@||dl.discordapp.net^
 @@||e.customeriomail.com^
+@@||everestengagement.com^
 @@||facebook.com^
 @@||facebook.net^
 @@||fb.com^
@@ -604,9 +611,11 @@
 @@||goto.target.com^
 @@||goto.walmart.com^
 @@||gsght.com^
+@@||i.ipromote.com^
 @@||ig.me^
 @@||instagram.com^
 @@||l.facebook.com^
+@@||l.instagram.com^
 @@||latency.discord.media^
 @@||link.swa.info^
 @@||links.getblueshift.com^
@@ -878,7 +887,7 @@
 @@||xmpp-service-prod.ol.epicgames.com^
 @@||xsts.auth.xboxlive.com^
 ! --------------------------------------------------------
-! ADS-B, Flugfunk & Luftfahrt (30)
+! ADS-B, Flugfunk & Luftfahrt (31)
 ! --------------------------------------------------------
 @@||1090mhz.uk^
 @@||adsb.im^
@@ -900,6 +909,7 @@
 @@||flyrealtraffic.com^
 @@||globe.adsb.fi^
 @@||hpradar.com^
+@@||l.e.jetstar.com^
 @@||link.wizzair.com^
 @@||map.flights^
 @@||opensky-network.org^
@@ -931,7 +941,7 @@
 @@||tube.e.kuaishou.com^
 @@||vesselfinder.com^
 ! --------------------------------------------------------
-! Smart Home & IoT (99)
+! Smart Home & IoT (100)
 ! --------------------------------------------------------
 @@||a.tuyaeu.com^
 @@||a1.tuyaeu.com^
@@ -974,6 +984,7 @@
 @@||home-assistant.io^
 @@||home.myharmony.com^
 @@||homebridge-gsh.iot.oz.nu^
+@@||homeylocal.com^
 @@||hooks.nabu.casa^
 @@||hub-api.airthin.gs^
 @@||images.tuyaeu.com^
@@ -1050,7 +1061,7 @@
 @@||track.grove.co^
 @@||wbsapi.withings.net^
 ! --------------------------------------------------------
-! Paketverfolgung & Lieferdienste (61)
+! Paketverfolgung & Lieferdienste (62)
 ! --------------------------------------------------------
 @@||account.postnord.com^
 @@||alitems.co^
@@ -1111,6 +1122,7 @@
 @@||tracking.truthfinder.com^
 @@||tracking.wordvineswz.com^
 @@||trackingsafeads.com^
+@@||trck.easy-m.de^
 @@||trk.musvccustom.net^
 @@||www.postnord.com^
 ! --------------------------------------------------------
@@ -1141,7 +1153,7 @@
 @@||webservice.meteofrance.com^
 @@||www.gdacs.org^
 ! --------------------------------------------------------
-! Sicherheit, Authentifizierung & Übersetzung (18)
+! Sicherheit, Authentifizierung & Übersetzung (19)
 ! --------------------------------------------------------
 @@||4.sophosxl.net^
 @@||ads.tdbank.com^
@@ -1150,6 +1162,7 @@
 @@||b.barracudacentral.org^
 @@||cavainternal.bankid.com^
 @@||cavanotification.bankid.com^
+@@||clicks.emails.n26.com^
 @@||cu.bankid.com^
 @@||d1.sophosupd.com^
 @@||d2.sophosupd.com^
@@ -1162,7 +1175,109 @@
 @@||sophosxl.net^
 @@||www.bankid.com^
 ! --------------------------------------------------------
-! DNS Whitelist – AdGuard Home Whitelist (Kompakt) (925)
+! Grauzone (99)
+! --------------------------------------------------------
+@@||a.jimdo.com^$important
+@@||a.magsrv.com^
+@@||ad.twinrdengine.com^
+@@||adc3.lol^
+@@||ads.mozilla.org^
+@@||analytics-xpress.jabra.com^$important
+@@||api.mixpanel.com^
+@@||api.phantom.avira-vpn.com^$important
+@@||backupstatic.twincdn.com^
+@@||bmedia-gcore.justservingfiles.net^
+@@||boerse.im^
+@@||browser-intake-datadoghq.com^
+@@||buzzer.xhamster.desi^
+@@||c.pki.goog^$important
+@@||cc-api-data.adobe.io^
+@@||cdn.modusygunaciro.com^
+@@||cdn23381261.ahacdn.me^
+@@||cdn52130432.ahacdn.me^
+@@||cdn69197141.ahacdn.me^
+@@||cdn70117085.ahacdn.me^
+@@||cdn82020935.ahacdn.me^
+@@||cdn83753766.ahacdn.me^
+@@||chtntor.com^
+@@||collector.xhamster.desi^
+@@||cws.conviva.com^
+@@||de.pornhub.org^
+@@||dns.google^$important
+@@||drivefrontend-pa.googleapis.com^
+@@||drivefrontend-pa.googleapis.com^$important
+@@||ep1.adtrafficquality.google^
+@@||feature-flagging.deepl.com^$important
+@@||firefox-portal-detection.com^
+@@||firefox-portal-detection.com^$important
+@@||fonts.jimstatic.com^$important
+@@||ge.xhamster.desi^
+@@||googleads.g.doubleclick.net^$important
+@@||ic-nss.flixcdn.com^
+@@||ic-ph-nss.xhcdn.com^
+@@||ic-tt-nss.xhcdn.com^
+@@||ic-ut-nss.xhcdn.com^
+@@||ic-vrm-nss.xhcdn.com^
+@@||ic-vt-nss.xhcdn.com^
+@@||imap.gmail.com^$important
+@@||img.doppiocdn.com^
+@@||incoming.telemetry.mozilla.org^
+@@||ip142234872.ahcdn.com^
+@@||ip142236442.ahcdn.com^
+@@||ip179686385.ahcdn.com^
+@@||ip225236225.ahcdn.com^
+@@||ip254336198.ahcdn.com^
+@@||jssdk.juneworewyjyna.com^
+@@||jssdk.modusygunaciro.com^
+@@||lens-pa.googleapis.com^$important
+@@||mygully.com^
+@@||oauth2.googleapis.com^$important
+@@||ovhv60.twincdn.com^
+@@||ovhv77.twincdn.com^
+@@||ovhv84.twincdn.com^
+@@||play-lh.googleusercontent.com^$important
+@@||pornohammer.com^
+@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^
+@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^$important
+@@||pushpad.xyz^
+@@||robinfrontend-pa.googleapis.com^$important
+@@||share.google^$important
+@@||signaler-pa.googleapis.com^$important
+@@||speechs3proto2-pa.googleapis.com^$important
+@@||static-ah.xhcdn.com^
+@@||static-nss.xhcdn.com^
+@@||static2.twincdn.com^
+@@||statsigapi.net^$important
+@@||thepornlist.net^
+@@||thumb-ah.flixcdn.com^
+@@||thumb-v-nss.xhcdn.com^
+@@||thumb-v-nss.xhpingcdn.com^
+@@||thumb-v4.xhcdn.com^
+@@||thumb-v8.xhcdn.com^
+@@||update.googleapis.com^$important
+@@||valentine.xhamster.desi^
+@@||video-a.xhcdn.com^
+@@||video-nss-a.xhcdn.com^
+@@||video-nss.xhcdn.com^
+@@||video3.xhcdn.com^
+@@||video5.xhcdn.com^
+@@||wp1045488.mail.server-he.de^$important
+@@||www.chtntor.com^
+@@||www.google-analytics.com^
+@@||www.googletagmanager.com^
+@@||www.googletagmanager.com^$important
+@@||www.ingenieur.de^
+@@||www.luxnote-hannover.de^$important
+@@||www.share.google^$important
+@@||www.xhamster.desi^
+@@||www.zdfheute.de^$important
+@@||xhamster.com^
+@@||xhamster.desi^
+@@||xhamster.desi^$client=W530|S26-Ultra-von-Stephan
+@@||you-porn.com^
+@@||youporndeutsch.biz^
+! --------------------------------------------------------
+! Sonstige / Nicht zugeordnet (940)
 ! --------------------------------------------------------
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -1293,6 +1408,7 @@
 @@||annonser.gess.no^
 @@||anrdoezrs.net^
 @@||anwb.webpower.eu^
+@@||aonetrk.com^
 @@||ap01.records.in.treasuredata.com^
 @@||api.ads.tvb.com^
 @@||api.bam-x.com^
@@ -1399,6 +1515,7 @@
 @@||clck.yandex.ru^
 @@||clckptrl.com^
 @@||clcktrck.com^
+@@||click-sap.sfmc-marketing.com^
 @@||click-trk.com^
 @@||click.adora-ai.com^
 @@||click.adrecord.com^
@@ -1436,6 +1553,7 @@
 @@||click.redditmail.com^
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
+@@||click.sbisec.co.jp^
 @@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.trackier.io^
@@ -1449,9 +1567,13 @@
 @@||clickfrauddefender.com^
 @@||clickiocdn.com^
 @@||clickpatrol.com^
+@@||clicks.asia-news.birkenstock.com^
 @@||clicks.aweber.com^
+@@||clicks.e-charleskeith.com^
+@@||clicks.mail.flixbus.com^
 @@||clicks.pipaffiliates.com^
 @@||clicks.trx-hub.com^
+@@||clicksemail.thefork.com^
 @@||clickserve.dartsearch.net^
 @@||clicktale.net^
 @@||clicktracker.getblue.io^
@@ -1605,18 +1727,17 @@
 @@||hbbtv.kika.de^
 @@||hbbtv.redbutton.de^
 @@||hidive.com^
+@@||home.arpa^
 @@||homeresource.online^
 @@||homerl.services^
 @@||homeservices.company^
 @@||homesrvcs.com^
-@@||homeylocal.com^
 @@||hostkarma.junkemailfilter.com^
 @@||href.li^
 @@||hs.eloqua.com^
 @@||hubspotemail.net^
 @@||hubspotlinks.com^
 @@||i.airtel.in^
-@@||i.ipromote.com^
 @@||iaurl.io^
 @@||id.i2i.jp^
 @@||iljmp.com^
@@ -1649,6 +1770,7 @@
 @@||l.klarna.com^
 @@||l.lefigaro.fr^
 @@||l.neqty.net^
+@@||l.ouest-france.fr^
 @@||leadfoxcloud.com^
 @@||learn.khanacademy.org^
 @@||learning.school^
@@ -1657,6 +1779,7 @@
 @@||link.betclic.com^
 @@||link.dana.id^
 @@||link.digitaladvisor.dk^
+@@||link.emails.povo.jp^
 @@||link.freshmail.mx^
 @@||link.meet5.net^
 @@||link.mobupps.com^
@@ -1669,6 +1792,7 @@
 @@||linkmybrand.com^
 @@||links.e.theatlantic.com^
 @@||links.email.crunchbase.com^
+@@||links.klook.com^
 @@||linksaffiliate.com^
 @@||linksmail.geosolinc.com^
 @@||linkspasson.com^
@@ -1715,6 +1839,7 @@
 @@||miwifi.com^
 @@||mjt.lu^
 @@||mktoweb.com^
+@@||ml.urban-research.com^
 @@||mmtro.com^
 @@||monitor.fraudblocker.com^
 @@||monitor.lunio.ai^
@@ -1784,6 +1909,7 @@
 @@||pntrac.com^
 @@||pntrack.com^
 @@||post.spmailtechno.com^
+@@||post.spmailtechnolo.com^
 @@||postaffiliatepro.com^
 @@||postsign.docusign.com^
 @@||ppcsecure.com^
@@ -1811,6 +1937,7 @@
 @@||qksrv.net^
 @@||r.akipam.com^
 @@||r.audible.de^
+@@||r.email.myghs.com^
 @@||r.jakuli.com^
 @@||r.lafamo.com^
 @@||r.linksprf.com^
@@ -1828,7 +1955,6 @@
 @@||recommender.scarabresearch.com^
 @@||redir.ownpage.fr^
 @@||redir.tradedoubler.com^
-@@||redirect.appmetrica.yandex.com^
 @@||redirect.at^
 @@||redirect.viglink.com^
 @@||redirector.eservice.emarsys.net^
@@ -1883,6 +2009,7 @@
 @@||skydrivesync.policies.live.net^
 @@||slickdeals.net^
 @@||smartclkdms.com^
+@@||smp.ne.jp^
 @@||smrtlnk.com^
 @@||smtp.focusgroupresearch.com^
 @@||solution.weborama.fr^
@@ -1913,6 +2040,7 @@
 @@||staticiv.com^
 @@||stats.gov.cn^
 @@||stendia.co.uk^
+@@||stn.mb.softbank.jp^
 @@||str.hit.gemius.pl^
 @@||stvkr.com^
 @@||superpages.com^
@@ -1939,6 +2067,7 @@
 @@||t.mmtrkr.com^
 @@||t.myvisualiq.net^
 @@||t.neory-tm.net^
+@@||t.peatix.com^
 @@||t.yesware.com^
 @@||tag.shopping-feed.com^
 @@||tagm.eduscho.at^
@@ -2021,7 +2150,6 @@
 @@||trackwithadsplus.com^
 @@||tradedoubler.com^
 @@||tradetracker.com^
-@@||trck.easy-m.de^
 @@||trck.fttrck.net^
 @@||trck.linkster.co^
 @@||trk.affapp.io^
@@ -2038,6 +2166,7 @@
 @@||trk.jetstrms.com^
 @@||trk.mg.aadvantageeshopping.com^
 @@||trk.nomadzdigital.com^
+@@||trk.novitadanonperdere.com^
 @@||trk.outbizz.com^
 @@||trk.rdrclp.com^
 @@||trk.specialized.com^
@@ -2054,6 +2183,7 @@
 @@||uinterbox.com^
 @@||uintertool.com^
 @@||uland.taobao.com^
+@@||ums.jejuair.net^
 @@||uns.apsis.one^
 @@||unsubscribe.email.premierleague.com^
 @@||unsubscribe.lhinsights.com^
@@ -2089,131 +2219,3 @@
 @@||xprrtupdate.com^
 @@||yellowbook.com^
 @@||zyxel.box^
-! --------------------------------------------------------
-! Grauzone (121)
-! --------------------------------------------------------
-@@||a.jimdo.com^
-@@||a.jimdo.com^$important
-@@||a.magsrv.com^
-@@||ad.twinrdengine.com^
-@@||adc3.lol^
-@@||ads.mozilla.org^
-@@||analytics-xpress.jabra.com^
-@@||analytics-xpress.jabra.com^$important
-@@||api.mixpanel.com^
-@@||api.phantom.avira-vpn.com^
-@@||api.phantom.avira-vpn.com^$important
-@@||backupstatic.twincdn.com^
-@@||bmedia-gcore.justservingfiles.net^
-@@||boerse.im^
-@@||browser-intake-datadoghq.com^
-@@||buzzer.xhamster.desi^
-@@||c.pki.goog^
-@@||c.pki.goog^$important
-@@||cc-api-data.adobe.io^
-@@||cdn.modusygunaciro.com^
-@@||cdn23381261.ahacdn.me^
-@@||cdn52130432.ahacdn.me^
-@@||cdn69197141.ahacdn.me^
-@@||cdn70117085.ahacdn.me^
-@@||cdn82020935.ahacdn.me^
-@@||cdn83753766.ahacdn.me^
-@@||chtntor.com^
-@@||collector.xhamster.desi^
-@@||cws.conviva.com^
-@@||de.pornhub.org^
-@@||dns.google^
-@@||dns.google^$important
-@@||drivefrontend-pa.googleapis.com^
-@@||drivefrontend-pa.googleapis.com^$important
-@@||ep1.adtrafficquality.google^
-@@||feature-flagging.deepl.com^
-@@||feature-flagging.deepl.com^$important
-@@||firefox-portal-detection.com^
-@@||firefox-portal-detection.com^$important
-@@||fonts.jimstatic.com^
-@@||fonts.jimstatic.com^$important
-@@||ge.xhamster.desi^
-@@||googleads.g.doubleclick.net^
-@@||googleads.g.doubleclick.net^$important
-@@||ic-nss.flixcdn.com^
-@@||ic-ph-nss.xhcdn.com^
-@@||ic-tt-nss.xhcdn.com^
-@@||ic-ut-nss.xhcdn.com^
-@@||ic-vrm-nss.xhcdn.com^
-@@||ic-vt-nss.xhcdn.com^
-@@||imap.gmail.com^
-@@||imap.gmail.com^$important
-@@||img.doppiocdn.com^
-@@||incoming.telemetry.mozilla.org^
-@@||ip142234872.ahcdn.com^
-@@||ip142236442.ahcdn.com^
-@@||ip179686385.ahcdn.com^
-@@||ip225236225.ahcdn.com^
-@@||ip254336198.ahcdn.com^
-@@||jssdk.juneworewyjyna.com^
-@@||jssdk.modusygunaciro.com^
-@@||lens-pa.googleapis.com^
-@@||lens-pa.googleapis.com^$important
-@@||mygully.com^
-@@||oauth2.googleapis.com^
-@@||oauth2.googleapis.com^$important
-@@||ovhv60.twincdn.com^
-@@||ovhv77.twincdn.com^
-@@||ovhv84.twincdn.com^
-@@||play-lh.googleusercontent.com^
-@@||play-lh.googleusercontent.com^$important
-@@||pornohammer.com^
-@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^
-@@||prod.ohttp-gateway.prod.webservices.mozgcp.net^$important
-@@||pushpad.xyz^
-@@||robinfrontend-pa.googleapis.com^
-@@||robinfrontend-pa.googleapis.com^$important
-@@||share.google^
-@@||share.google^$important
-@@||signaler-pa.googleapis.com^
-@@||signaler-pa.googleapis.com^$important
-@@||speechs3proto2-pa.googleapis.com^
-@@||speechs3proto2-pa.googleapis.com^$important
-@@||static-ah.xhcdn.com^
-@@||static-nss.xhcdn.com^
-@@||static2.twincdn.com^
-@@||statsigapi.net^
-@@||statsigapi.net^$important
-@@||thepornlist.net^
-@@||thumb-ah.flixcdn.com^
-@@||thumb-v-nss.xhcdn.com^
-@@||thumb-v-nss.xhpingcdn.com^
-@@||thumb-v4.xhcdn.com^
-@@||thumb-v8.xhcdn.com^
-@@||update.googleapis.com^
-@@||update.googleapis.com^$important
-@@||valentine.xhamster.desi^
-@@||video-a.xhcdn.com^
-@@||video-nss-a.xhcdn.com^
-@@||video-nss.xhcdn.com^
-@@||video3.xhcdn.com^
-@@||video5.xhcdn.com^
-@@||wp1045488.mail.server-he.de^
-@@||wp1045488.mail.server-he.de^$important
-@@||www.chtntor.com^
-@@||www.google-analytics.com^
-@@||www.googletagmanager.com^
-@@||www.googletagmanager.com^$important
-@@||www.ingenieur.de^
-@@||www.luxnote-hannover.de^
-@@||www.luxnote-hannover.de^$important
-@@||www.share.google^
-@@||www.share.google^$important
-@@||www.xhamster.desi^
-@@||www.zdfheute.de^
-@@||www.zdfheute.de^$important
-@@||xhamster.com^
-@@||xhamster.desi^
-@@||xhamster.desi^$client=W530|S26-Ultra-von-Stephan
-@@||you-porn.com^
-@@||youporndeutsch.biz^
-! --------------------------------------------------------
-! Sonstige / Nicht zugeordnet (1)
-! --------------------------------------------------------
-@@||l.ouest-france.fr^
